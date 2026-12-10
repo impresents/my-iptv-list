@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 import urllib.request
+import gzip, io
 import xml.etree.ElementTree as ET
 import re, json, os, tempfile, unicodedata, copy
 from pathlib import Path
@@ -38,18 +39,16 @@ ALIAS_MAP = {
 
 def fix_time(time_str, offset_hours):
     try:
-        # Örnek: 20260315120000 +0000
-        clean_time = time_str.split(' ')[0]
-        dt = datetime.strptime(clean_time, "%Y%m%d%H%M%S")
-        dt = dt + timedelta(hours=offset_hours)
-        return dt.strftime("%Y%m%d%H%M%S") + " +0300"
+        dt = datetime.strptime(time_str, "%Y%m%d%H%M%S %z")
+        return dt.astimezone(timezone(timedelta(hours=offset_hours))).strftime("%Y%m%d%H%M%S %z")
     except:
         return time_str
 
-# Saat düzeltmesi TÜM yeni kaynaklarda yukarıdaki mevcut yöntemle uygulanır.
-SOURCES = [(f"Turkey {n}", f"https://www.open-epg.com/files/turkey{n}.xml") for n in (3, 4, 5)]
+SOURCES = [("Turkey", "https://www.open-epg.com/files/turkey.xml.gz")]
 ALIAS_MAP.update({"Kanal 24": ["24", "24 TV"], "TRT 3": ["TRT 3 Spor"],
                   "Bengütürk": ["Bengütürk TV"], "TELE1": ["TELE 1"]})
+ALIAS_MAP.update({"Akit TV": ["Akit"], "Habertürk": ["Habertürk TV"],
+                  "BBC World": ["BBC World News", "BBC News"]})
 # 24 TV ve Kanal 24 aynı kanaldır; çift yayın akışı üretmeyiz.
 CHANNELS_DATA.pop("24 TV", None)
 CHANNELS_DATA.update({"BRT 1": "BRT1.tr", "BRT 2": "BRT2.tr"})
@@ -77,7 +76,15 @@ def download(url):
             if size > 32 * 1024 * 1024:
                 raise ValueError("XML boyut sınırı aşıldı")
             chunks.append(chunk)
-    root = ET.fromstring(b"".join(chunks))
+    return parse_feed(b"".join(chunks))
+
+def parse_feed(data):
+    if data.startswith(b"\x1f\x8b"):
+        with gzip.GzipFile(fileobj=io.BytesIO(data)) as source:
+            data = source.read(32 * 1024 * 1024 + 1)
+    if len(data) > 32 * 1024 * 1024:
+        raise ValueError("XML boyut sınırı aşıldı")
+    root = ET.fromstring(data)
     if root.tag != "tv" or not root.findall("programme"):
         raise ValueError("Geçerli XMLTV programları bulunamadı")
     return root
