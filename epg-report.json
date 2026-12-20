@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-19T21:35:39.857597+00:00",
-  "channel_count": 145,
+  "updated_utc": "2026-12-20T05:29:51.587442+00:00",
+  "channel_count": 143,
   "sources": {
     "Kanal 24": "Turkey",
     "360": "Turkey",
@@ -138,9 +138,7 @@
     "TV42": "Turkey",
     "TV 5": "Turkey",
     "TV8": "Turkey",
-    "TV8.5": "Turkey",
     "TVNET": "Turkey",
-    "TYT Türk": "Turkey",
     "Ülke TV": "Turkey",
     "ULUSAL TV": "Turkey",
     "VAV TV": "Turkey",
@@ -155,6 +153,8 @@
     "TGRT Belgesel",
     "TJK TV",
     "TRT 4K",
+    "TV8.5",
+    "TYT Türk",
     "Teve2"
   ],
   "last_programme": {
@@ -294,9 +294,7 @@
     "TV42": "20261220235900 +0300",
     "TV 5": "20261221154700 +0300",
     "TV8": "20261221160000 +0300",
-    "TV8.5": "20261220030000 +0300",
     "TVNET": "20261221154500 +0300",
-    "TYT Türk": "20261220030000 +0300",
     "Ülke TV": "20261221160000 +0300",
     "ULUSAL TV": "20261221180000 +0300",
     "VAV TV": "20261222030000 +0300",
