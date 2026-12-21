@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-20T21:52:07.314300+00:00",
-  "channel_count": 146,
+  "updated_utc": "2026-12-21T06:03:21.171773+00:00",
+  "channel_count": 145,
   "sources": {
     "Kanal 24": "Turkey",
     "360": "Turkey",
@@ -40,7 +40,6 @@
     "Diyanet TV": "Turkey",
     "DMAX": "Turkey",
     "DocuScreen": "Turkey",
-    "Dost TV": "Turkey",
     "Dream Türk": "Turkey",
     "Ekol TV": "Turkey",
     "Ekotürk": "Turkey",
@@ -151,6 +150,7 @@
   },
   "errors": {},
   "missing": [
+    "Dost TV",
     "MK TV",
     "Sıfır TV",
     "TGRT Belgesel",
@@ -196,7 +196,6 @@
     "Diyanet TV": "20261222094500 +0300",
     "DMAX": "20261222094700 +0300",
     "DocuScreen": "20261222094500 +0300",
-    "Dost TV": "20261221012000 +0300",
     "Dream Türk": "20261222120000 +0300",
     "Ekol TV": "20261222100000 +0300",
     "Ekotürk": "20261222103000 +0300",
