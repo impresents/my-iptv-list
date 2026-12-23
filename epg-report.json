@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-23T14:12:27.101940+00:00",
-  "channel_count": 146,
+  "updated_utc": "2026-12-23T23:23:41.973273+00:00",
+  "channel_count": 145,
   "sources": {
     "Kanal 24": "Turkey",
     "360": "Turkey",
@@ -26,7 +26,6 @@
     "beIN SPORTS HABER": "Turkey",
     "Bengütürk": "Turkey",
     "Beyaz TV": "Turkey",
-    "Bi Kanal": "Turkey",
     "BİR TV": "Turkey",
     "Bloomberg HT": "Turkey",
     "BRT 1": "Turkey",
@@ -151,6 +150,7 @@
   },
   "errors": {},
   "missing": [
+    "Bi Kanal",
     "MK TV",
     "Sıfır TV",
     "TGRT Belgesel",
@@ -182,7 +182,6 @@
     "beIN SPORTS HABER": "20261225103000 +0300",
     "Bengütürk": "20261225100000 +0300",
     "Beyaz TV": "20261225110000 +0300",
-    "Bi Kanal": "20261224000000 +0300",
     "BİR TV": "20261225094500 +0300",
     "Bloomberg HT": "20261225094500 +0300",
     "BRT 1": "20261225100000 +0300",
