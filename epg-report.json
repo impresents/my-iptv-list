@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-25T06:46:52.180696+00:00",
-  "channel_count": 146,
+  "updated_utc": "2026-12-25T18:55:15.070086+00:00",
+  "channel_count": 145,
   "sources": {
     "Kanal 24": "Turkey",
     "360": "Turkey",
@@ -14,7 +14,6 @@
     "A Para": "Turkey",
     "A Spor": "Turkey",
     "ATV": "Turkey",
-    "AZTV 1": "Turkey",
     "Baby Tv": "Turkey",
     "Bbc Earth": "Turkey",
     "BBC World": "Turkey",
@@ -151,6 +150,7 @@
   },
   "errors": {},
   "missing": [
+    "AZTV 1",
     "MK TV",
     "Sıfır TV",
     "TGRT Belgesel",
@@ -170,7 +170,6 @@
     "A Para": "20261227100000 +0300",
     "A Spor": "20261227110000 +0300",
     "ATV": "20261227100000 +0300",
-    "AZTV 1": "20261225210000 +0300",
     "Baby Tv": "20261227095000 +0300",
     "Bbc Earth": "20261227100000 +0300",
     "BBC World": "20261227100000 +0300",
