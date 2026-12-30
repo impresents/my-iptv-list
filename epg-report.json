@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-29T20:17:54.000153+00:00",
-  "channel_count": 145,
+  "updated_utc": "2026-12-30T07:00:19.985277+00:00",
+  "channel_count": 143,
   "sources": {
     "Kanal 24": "Turkey",
     "360": "Turkey",
@@ -115,7 +115,6 @@
     "TRT 2": "Turkey",
     "TRT 3": "Turkey",
     "TRT Arabi": "Turkey",
-    "TRT Avaz": "Turkey",
     "TRT Belgesel": "Turkey",
     "TRT Çocuk": "Turkey",
     "TRT Diyanet Çocuk": "Turkey",
@@ -126,7 +125,6 @@
     "TRT Müzik": "Turkey",
     "TRT Spor": "Turkey",
     "TRT Spor Yıldız": "Turkey",
-    "TRT Türk": "Turkey",
     "TRT World": "Turkey",
     "Türk Haber": "Turkey",
     "TÜRKMENELİ TV": "Turkey",
@@ -155,6 +153,8 @@
     "TGRT Belgesel",
     "TJK TV",
     "TRT 4K",
+    "TRT Avaz",
+    "TRT Türk",
     "Teve2"
   ],
   "last_programme": {
@@ -271,7 +271,6 @@
     "TRT 2": "20261231120000 +0300",
     "TRT 3": "20261231123000 +0300",
     "TRT Arabi": "20261231120000 +0300",
-    "TRT Avaz": "20261229233000 +0300",
     "TRT Belgesel": "20261231115500 +0300",
     "TRT Çocuk": "20261231114500 +0300",
     "TRT Diyanet Çocuk": "20261231114500 +0300",
@@ -282,7 +281,6 @@
     "TRT Müzik": "20261231120000 +0300",
     "TRT Spor": "20261231115000 +0300",
     "TRT Spor Yıldız": "20261231003000 +0300",
-    "TRT Türk": "20261229233000 +0300",
     "TRT World": "20261231120000 +0300",
     "Türk Haber": "20261231120000 +0300",
     "TÜRKMENELİ TV": "20261231120000 +0300",
