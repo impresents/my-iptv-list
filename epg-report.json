@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2027-01-01T07:28:43.775296+00:00",
-  "channel_count": 126,
+  "updated_utc": "2027-01-01T20:17:01.547101+00:00",
+  "channel_count": 121,
   "sources": {
     "360": "Turkey",
     "A2": "Turkey",
@@ -95,7 +95,6 @@
     "Trace Urban": "Turkey",
     "TRT 2": "Turkey",
     "TRT 3": "Turkey",
-    "TRT 4K": "Turkey",
     "TRT Arabi": "Turkey",
     "TRT Avaz": "Turkey",
     "TRT Belgesel": "Turkey",
@@ -123,17 +122,15 @@
     "ULUSAL TV": "Turkey",
     "VAV TV": "Turkey",
     "Viasat Explore": "Turkey",
-    "Viasat History": "Turkey",
-    "Bbc Earth": "Önceki sağlam dosya",
-    "Dost TV": "Önceki sağlam dosya",
-    "Sinema 1001": "Önceki sağlam dosya",
-    "Sinema Aksiyon": "Önceki sağlam dosya"
+    "Viasat History": "Turkey"
   },
   "errors": {},
   "missing": [
     "ATV",
     "Alem FM",
+    "Bbc Earth",
     "Bengütürk",
+    "Dost TV",
     "Kafa Radyo",
     "Kanal 24",
     "Kanal D",
@@ -145,10 +142,13 @@
     "Radyo Viva",
     "Show Radyo",
     "Show Türk",
+    "Sinema 1001",
+    "Sinema Aksiyon",
     "Sıfır TV",
     "TGRT Belgesel",
     "TJK TV",
     "TRT 1",
+    "TRT 4K",
     "TRT GENÇ",
     "TRT Spor",
     "TRT Spor Yıldız",
@@ -251,7 +251,6 @@
     "Trace Urban": "20270103110000 +0300",
     "TRT 2": "20270103052800 +0300",
     "TRT 3": "20270103113000 +0300",
-    "TRT 4K": "20270101230000 +0300",
     "TRT Arabi": "20270103110000 +0300",
     "TRT Avaz": "20270101233000 +0300",
     "TRT Belgesel": "20270103112000 +0300",
@@ -279,10 +278,6 @@
     "ULUSAL TV": "20270103110000 +0300",
     "VAV TV": "20270103110000 +0300",
     "Viasat Explore": "20270103110000 +0300",
-    "Viasat History": "20270103103500 +0300",
-    "Bbc Earth": "20270101110000 +0300",
-    "Dost TV": "20270101110000 +0300",
-    "Sinema 1001": "20270101120000 +0300",
-    "Sinema Aksiyon": "20270101110000 +0300"
+    "Viasat History": "20270103103500 +0300"
   }
 }
